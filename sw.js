@@ -1,4 +1,4 @@
-const CACHE = 'foldnote-v2';
+const CACHE = 'foldnote-v3';
 const CORE = [
   './',
   './index.html',
