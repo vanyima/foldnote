@@ -1,0 +1,32 @@
+{
+  "name": "折页 FOLDNOTE — 蛋白质预测与设计通识课",
+  "short_name": "折页",
+  "description": "给 AI 产品经理的蛋白质预测与设计通识课。四个模块，从一条序列的结构，到一张能用于产品判断的能力地图。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2eee3",
+  "theme_color": "#0d2d25",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
